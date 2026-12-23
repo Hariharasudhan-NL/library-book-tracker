@@ -28,7 +28,7 @@ def home():
         print("New book added:", title)
         return redirect("/")
 
-    return render_template("index.html", books=books)
+    return render_template("index.html", books=books,total_books=len(books))
 
 
 # Issue a book
