@@ -25,6 +25,7 @@ def home():
         }
 
         books.append(book)
+        print("New book added:", title)
         return redirect("/")
 
     return render_template("index.html", books=books)
